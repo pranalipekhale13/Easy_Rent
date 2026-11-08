@@ -2,6 +2,29 @@
     height: 200px;
             
 }
+.nearby-places {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 12px;
+    background: #f8fafc;
+    box-shadow: 0 4px 16px #0f172a14;
+}
+.nearby-places h2 { margin: 0 0 16px; }
+.nearby-places-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+.nearby-place {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    padding: 12px;
+    border-radius: 8px;
+    background: white;
+    color: #475569;
+}
+.nearby-place svg { width: 25px; color: #0891b2; flex-shrink: 0; }
+.nearby-place span { display: grid; gap: 3px; }
+.nearby-place strong { color: #0f172a; }
 .review-card {
     border: 1px solid black;
     padding: 10px;
