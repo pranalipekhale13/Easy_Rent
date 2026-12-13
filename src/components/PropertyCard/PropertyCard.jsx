@@ -1,7 +1,7 @@
 import './PropertyCard.css'
-import DummyImage from "./house.png"
 import {LandPlot , Building2,HandCoins} from "lucide-react"
 import Button from '../Button/Button';
+import RatingView from '../RatingView/RatingView';
 import { useNavigate } from 'react-router';
 
 function Propertyinfo({ icon, label }) {
@@ -14,12 +14,16 @@ function Propertyinfo({ icon, label }) {
 }
 
 
-function PropertyCard({ id, title, propertyType, size, rent }) {
+function PropertyCard({ id, title, propertyType, size, rent,rating , photos }) {
   let navigate = useNavigate();
   
   return (
     <div className="property-card">
-        <img src={DummyImage} alt="Property" className="property-image" />
+        <img src={photos[0]} alt="Property" className="property-card-image" />
+        <div className="property-card-info">
+        <div className="property-card-rating">
+          <RatingView rating={rating} />
+        </div>
         <h2 className="property-title">{title}</h2>
         <Propertyinfo icon= {<Building2 />} label= {propertyType} />
         <Propertyinfo icon= {<LandPlot />} label= {size}/>
@@ -29,6 +33,7 @@ function PropertyCard({ id, title, propertyType, size, rent }) {
         <Button title={"View Details"} onClick={() => {
           navigate(`/property/${id}`);
         }} />
+       </div>
        </div>
     </div>
   );

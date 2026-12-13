@@ -1,4 +1,4 @@
-
+import React, { useEffect } from 'react';
 import './PropertyDetails.css'
 import { useParams } from 'react-router';
 import DummyImg from "./house.png";
@@ -28,7 +28,9 @@ function PropertyDetails() {
 
   const { id } = useParams();
   const propertyDetails = PROPERTIES.find((property) => property.id === id);
-
+useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
   const NEARBY_PLACES_ICON_MAP = {
     Hospital: <Hospital />,
     SCHOOLS: <University />,
@@ -59,7 +61,16 @@ function PropertyDetails() {
 
   return (
     <div>
-      <img src={DummyImg} alt="Property" className="property-image" />
+       <div className="property-photo-gallery">
+        {propertyDetails.photos.map((photo, index) => (
+          <img
+            key={photo}
+            src={photo}
+            alt={`${propertyDetails.title} photo ${index + 1}`}
+            className="property-image"
+          />
+        ))}
+      </div>
       <h1>{propertyDetails.title}</h1>
             <div className="property-info">
       <p>Type: {propertyDetails.propertyType}</p>
@@ -68,6 +79,7 @@ function PropertyDetails() {
       <p>Description: {propertyDetails.description}</p>
       <p>Location: {propertyDetails.area}, {propertyDetails.city}</p>
       </div>
+      
       <div>
         <SubHeading subheading="Amenities:" />
         <div className="amenities-container">

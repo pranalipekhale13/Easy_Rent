@@ -1,3 +1,53 @@
+import Img1 from "./assets/1.jpg"
+import Img2 from "./assets/2.jpg"
+import Img3 from "./assets/3.jpg"
+import Img4 from "./assets/4.jpg"
+import Img5 from "./assets/5.jpg"
+import Img6 from "./assets/6.jpg"
+import Img7 from "./assets/7.jpg"
+import Img8 from "./assets/8.jpg"
+import Img9 from "./assets/9.jpg"
+import Img10 from "./assets/10.jpg"
+import Img11 from "./assets/11.jpg"
+import Img12 from "./assets/12.jpg"
+import Img13 from "./assets/13.jpg"
+import Img14 from "./assets/14.jpg"
+import Img15 from "./assets/15.jpg"
+import Img16 from "./assets/16.jpg"
+import Img17 from "./assets/17.jpg"
+import Img18 from "./assets/18.jpg"
+import Img19 from "./assets/19.jpg"
+import Img20 from "./assets/20.jpg"
+import Img21 from "./assets/21.jpg"
+import Img22 from "./assets/22.jpg"
+import Img23 from "./assets/23.jpg"
+import Img24 from "./assets/24.jpg"
+import Img25 from "./assets/25.jpg"
+import Img27 from "./assets/27.jpg"
+import Img28 from "./assets/28.jpg"
+import Img29 from "./assets/29.jpg"
+import Img30 from "./assets/30.jpg"
+import Img31 from "./assets/31.jpg"
+import Img32 from "./assets/32.jpg"
+import Img33 from "./assets/33.jpg"
+import Img34 from "./assets/34.jpg"
+import Img35 from "./assets/35.jpg"
+import Img36 from "./assets/36.jpg"
+import Img37 from "./assets/37.jpg"
+import Img38 from "./assets/38.jpg"
+import Img39 from "./assets/39.jpg"
+import Img40 from "./assets/40.jpg"
+import Img41 from "./assets/41.jpg"
+import Img42 from "./assets/42.jpg"
+import Img43 from "./assets/43.jpg"
+import Img44 from "./assets/44.jpg"
+import Img45 from "./assets/45.jpg"
+import Img46 from "./assets/46.jpg"
+import Img47 from "./assets/47.jpg"
+import Img48 from "./assets/48.jpg"
+import Img49 from "./assets/49.jpg"
+import Img50 from "./assets/50.jpg"
+
 const PROPERTIES = [
   {
     "id": "prop-001",
@@ -13,7 +63,7 @@ const PROPERTIES = [
       "power backup",
       "security"
     ],
-    "photos": [],
+    "photos": [Img4, Img32 , Img48, Img40],
     "reviews": 209,
     "reviewDetails": [
       {
@@ -77,7 +127,7 @@ const PROPERTIES = [
       "lift",
       "parking"
     ],
-    "photos": [],
+    "photos": [Img5, Img4, Img29, Img44],
     "reviews": 161,
     "owner": {
       "name": "Ritu Sharma",
@@ -143,7 +193,7 @@ const PROPERTIES = [
       "lift",
       "parking"
     ],
-    "photos": [],
+    "photos":[ Img28, Img5, Img50, Img21],
     "reviews": 203,
     "owner": {
       "name": "Ritu Sharma",
@@ -210,7 +260,7 @@ const PROPERTIES = [
       "power backup",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img18, Img30, Img49, Img3],
     "reviews": 132,
     "owner": {
       "name": "Priya Singh",
@@ -275,7 +325,7 @@ const PROPERTIES = [
       "play area",
       "garden"
     ],
-    "photos": [],
+    "photos": [Img47, Img32, Img43, Img17],
     "reviews": 176,
     "owner": {
       "name": "Priya Singh",
@@ -343,7 +393,7 @@ const PROPERTIES = [
       "gym",
       "parking"
     ],
-    "photos": [],
+    "photos": [Img15, Img45, Img17, Img40],
     "reviews": 167,
     "owner": {
       "name": "Manish Gupta",
@@ -407,7 +457,7 @@ const PROPERTIES = [
       "wifi",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img1, Img47, Img12, Img8],
     "reviews": 200,
     "owner": {
       "name": "Deepa Nair",
@@ -471,7 +521,7 @@ const PROPERTIES = [
       "garden",
       "wifi"
     ],
-    "photos": [],
+    "photos": [Img38, Img43, Img32, Img16],
     "reviews": 115,
     "owner": {
       "name": "Neha Verma",
@@ -536,7 +586,7 @@ const PROPERTIES = [
       "garden",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img40, Img49, Img19, Img37],
     "reviews": 85,
     "owner": {
       "name": "Ritu Sharma",
@@ -601,7 +651,7 @@ const PROPERTIES = [
       "security",
       "parking"
     ],
-    "photos": [],
+    "photos": [Img18, Img37, Img17, Img29],
     "reviews": 181,
     "owner": {
       "name": "Deepa Nair",
@@ -666,7 +716,7 @@ const PROPERTIES = [
       "clubhouse",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img10, Img42, Img41, Img6],
     "reviews": 30,
     "owner": {
       "name": "Sanjay Mehta",
@@ -733,7 +783,7 @@ const PROPERTIES = [
       "power backup",
       "security"
     ],
-    "photos": [],
+    "photos": [Img28, Img21, Img33, Img25],
     "reviews": 190,
     "owner": {
       "name": "Kavita Joshi",
@@ -801,7 +851,7 @@ const PROPERTIES = [
       "clubhouse",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img39, Img47, Img16, Img15],
     "reviews": 126,
     "owner": {
       "name": "Kavita Joshi",
@@ -868,7 +918,7 @@ const PROPERTIES = [
       "swimming pool",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img15, Img3, Img1, Img6],
     "reviews": 93,
     "owner": {
       "name": "Neha Verma",
@@ -933,7 +983,7 @@ const PROPERTIES = [
       "power backup",
       "wifi"
     ],
-    "photos": [],
+    "photos": [Img4, Img19, Img31, Img46],
     "reviews": 27,
     "owner": {
       "name": "Vikram Reddy",
@@ -997,7 +1047,7 @@ const PROPERTIES = [
       "play area",
       "garden"
     ],
-    "photos": [],
+    "photos": [Img22, Img41, Img16, Img19],
     "reviews": 203,
     "owner": {
       "name": "Kavita Joshi",
@@ -1061,7 +1111,7 @@ const PROPERTIES = [
       "power backup",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img3, Img35, Img14, Img34],
     "reviews": 197,
     "owner": {
       "name": "Deepa Nair",
@@ -1125,7 +1175,7 @@ const PROPERTIES = [
       "lift",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img39, Img42, Img22, Img21],
     "reviews": 78,
     "owner": {
       "name": "Rajesh Patel",
@@ -1191,7 +1241,7 @@ const PROPERTIES = [
       "swimming pool",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img49, Img19, Img40, Img22],
     "reviews": 101,
     "owner": {
       "name": "Ritu Sharma",
@@ -1259,7 +1309,7 @@ const PROPERTIES = [
       "play area",
       "swimming pool"
     ],
-    "photos": [],
+    "photos": [Img27, Img3, Img22, Img1],
     "reviews": 77,
     "owner": {
       "name": "Dinesh Khanna",
@@ -1325,7 +1375,7 @@ const PROPERTIES = [
       "garden",
       "security"
     ],
-    "photos": [],
+    "photos": [Img15, Img28, Img11, Img12],
     "reviews": 195,
     "owner": {
       "name": "Deepa Nair",
@@ -1393,7 +1443,7 @@ const PROPERTIES = [
       "gym",
       "parking"
     ],
-    "photos": [],
+    "photos": [Img23, Img3, Img34, Img4],
     "reviews": 15,
     "owner": {
       "name": "Priya Singh",
@@ -1460,7 +1510,7 @@ const PROPERTIES = [
       "security",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img11, Img13, Img24, Img40],
     "reviews": 199,
     "owner": {
       "name": "Sanjay Mehta",
@@ -1528,7 +1578,7 @@ const PROPERTIES = [
       "gym",
       "parking"
     ],
-    "photos": [],
+    "photos": [Img41, Img45, Img22, Img46],
     "reviews": 216,
     "owner": {
       "name": "Rajesh Patel",
@@ -1593,7 +1643,7 @@ const PROPERTIES = [
       "gym",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img16, Img45, Img14, Img8],
     "reviews": 188,
     "owner": {
       "name": "Sanjay Mehta",
@@ -1658,7 +1708,7 @@ const PROPERTIES = [
       "play area",
       "security"
     ],
-    "photos": [],
+    "photos": [Img7, Img11, Img40, Img44],
     "reviews": 202,
     "owner": {
       "name": "Ritu Sharma",
@@ -1723,7 +1773,7 @@ const PROPERTIES = [
       "lift",
       "parking"
     ],
-    "photos": [],
+    "photos": [Img35, Img2, Img49, Img13],
     "reviews": 82,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -1789,7 +1839,7 @@ const PROPERTIES = [
       "swimming pool",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img3, Img39, Img9, Img46],
     "reviews": 25,
     "owner": {
       "name": "Ritu Sharma",
@@ -1857,7 +1907,7 @@ const PROPERTIES = [
       "parking",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img1, Img37, Img16, Img15],
     "reviews": 134,
     "owner": {
       "name": "Amit Sharma",
@@ -1922,7 +1972,7 @@ const PROPERTIES = [
       "garden",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img16, Img11, Img6, Img38],
     "reviews": 118,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -1990,7 +2040,7 @@ const PROPERTIES = [
       "play area",
       "security"
     ],
-    "photos": [],
+    "photos": [Img3, Img32, Img31, Img42],
     "reviews": 181,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -2057,7 +2107,7 @@ const PROPERTIES = [
       "swimming pool",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img36, Img14, Img1, Img27],
     "reviews": 128,
     "owner": {
       "name": "Neha Verma",
@@ -2122,7 +2172,7 @@ const PROPERTIES = [
       "garden",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img35, Img29, Img7, Img8],
     "reviews": 90,
     "owner": {
       "name": "Priya Singh",
@@ -2189,7 +2239,7 @@ const PROPERTIES = [
       "gym",
       "swimming pool"
     ],
-    "photos": [],
+    "photos": [Img15, Img38, Img41, Img8],
     "reviews": 200,
     "owner": {
       "name": "Dinesh Khanna",
@@ -2257,7 +2307,7 @@ const PROPERTIES = [
       "lift",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img18, Img23, Img12, Img4],
     "reviews": 83,
     "owner": {
       "name": "Ritu Sharma",
@@ -2323,7 +2373,7 @@ const PROPERTIES = [
       "play area",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img31, Img45, Img1, Img22],
     "reviews": 114,
     "owner": {
       "name": "Manish Gupta",
@@ -2391,7 +2441,7 @@ const PROPERTIES = [
       "clubhouse",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img12, Img48, Img32, Img11],
     "reviews": 139,
     "owner": {
       "name": "Ritu Sharma",
@@ -2458,7 +2508,7 @@ const PROPERTIES = [
       "play area",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img1, Img40, Img39, Img22],
     "reviews": 116,
     "owner": {
       "name": "Neha Verma",
@@ -2524,7 +2574,7 @@ const PROPERTIES = [
       "power backup",
       "security"
     ],
-    "photos": [],
+    "photos": [Img20, Img25, Img33, Img22],
     "reviews": 153,
     "owner": {
       "name": "Sanjay Mehta",
@@ -2590,7 +2640,7 @@ const PROPERTIES = [
       "garden",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img42, Img50, Img3, Img28],
     "reviews": 162,
     "owner": {
       "name": "Amit Sharma",
@@ -2658,7 +2708,7 @@ const PROPERTIES = [
       "lift",
       "wifi"
     ],
-    "photos": [],
+    "photos": [Img46, Img8, Img13, Img11],
     "reviews": 210,
     "owner": {
       "name": "Dinesh Khanna",
@@ -2723,7 +2773,7 @@ const PROPERTIES = [
       "swimming pool",
       "parking"
     ],
-    "photos": [],
+    "photos": [Img2, Img42, Img41, Img24],
     "reviews": 37,
     "owner": {
       "name": "Ritu Sharma",
@@ -2788,7 +2838,7 @@ const PROPERTIES = [
       "security",
       "garden"
     ],
-    "photos": [],
+    "photos": [Img8, Img35, Img17, Img18],
     "reviews": 178,
     "owner": {
       "name": "Vikram Reddy",
@@ -2856,7 +2906,7 @@ const PROPERTIES = [
       "power backup",
       "parking"
     ],
-    "photos": [],
+    "photos": [Img41, Img45, Img25, Img18],
     "reviews": 37,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -2920,7 +2970,7 @@ const PROPERTIES = [
       "garden",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img45, Img48, Img22, Img32],
     "reviews": 147,
     "owner": {
       "name": "Vikram Reddy",
@@ -2988,7 +3038,7 @@ const PROPERTIES = [
       "clubhouse",
       "wifi"
     ],
-    "photos": [],
+    "photos": [Img45, Img27, Img22, Img11],
     "reviews": 217,
     "owner": {
       "name": "Sanjay Mehta",
@@ -3054,7 +3104,7 @@ const PROPERTIES = [
       "security",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img12, Img24, Img10, Img7],
     "reviews": 135,
     "owner": {
       "name": "Neha Verma",
@@ -3118,7 +3168,7 @@ const PROPERTIES = [
       "power backup",
       "garden"
     ],
-    "photos": [],
+    "photos": [Img49, Img12, Img35, Img46],
     "reviews": 211,
     "owner": {
       "name": "Amit Sharma",
@@ -3183,7 +3233,7 @@ const PROPERTIES = [
       "garden",
       "parking"
     ],
-    "photos": [],
+    "photos": [Img20, Img38, Img13, Img30],
     "reviews": 177,
     "owner": {
       "name": "Deepa Nair",
@@ -3249,7 +3299,7 @@ const PROPERTIES = [
       "parking",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img6, Img30, Img47, Img10],
     "reviews": 105,
     "owner": {
       "name": "Rajesh Patel",
@@ -3313,7 +3363,7 @@ const PROPERTIES = [
       "security",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img7, Img37, Img15, Img38],
     "reviews": 185,
     "owner": {
       "name": "Rajesh Patel",
@@ -3377,7 +3427,7 @@ const PROPERTIES = [
       "security",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img17, Img41, Img36, Img40],
     "reviews": 161,
     "owner": {
       "name": "Deepa Nair",
@@ -3445,7 +3495,7 @@ const PROPERTIES = [
       "parking",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img47, Img42, Img20, Img15],
     "reviews": 21,
     "owner": {
       "name": "Priya Singh",
@@ -3511,7 +3561,7 @@ const PROPERTIES = [
       "parking",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img27, Img18, Img5, Img19],
     "reviews": 169,
     "owner": {
       "name": "Deepa Nair",
@@ -3575,7 +3625,7 @@ const PROPERTIES = [
       "play area",
       "wifi"
     ],
-    "photos": [],
+    "photos": [Img7, Img9, Img34, Img25],
     "reviews": 82,
     "owner": {
       "name": "Deepa Nair",
@@ -3639,7 +3689,7 @@ const PROPERTIES = [
       "swimming pool",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img32, Img5, Img31, Img36],
     "reviews": 64,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -3707,7 +3757,7 @@ const PROPERTIES = [
       "wifi",
       "security"
     ],
-    "photos": [],
+    "photos": [Img38, Img20, Img7, Img42],
     "reviews": 18,
     "owner": {
       "name": "Rajesh Patel",
@@ -3771,7 +3821,7 @@ const PROPERTIES = [
       "parking",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img5, Img32, Img10, Img40],
     "reviews": 133,
     "owner": {
       "name": "Ritu Sharma",
@@ -3835,7 +3885,7 @@ const PROPERTIES = [
       "wifi",
       "garden"
     ],
-    "photos": [],
+    "photos": [Img19, Img33, Img25, Img48],
     "reviews": 27,
     "owner": {
       "name": "Sanjay Mehta",
@@ -3901,7 +3951,7 @@ const PROPERTIES = [
       "lift",
       "security"
     ],
-    "photos": [],
+    "photos": [Img10, Img32, Img18, Img13],
     "reviews": 152,
     "owner": {
       "name": "Neha Verma",
@@ -3968,7 +4018,7 @@ const PROPERTIES = [
       "security",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img45, Img34, Img46, Img5],
     "reviews": 128,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -4034,7 +4084,7 @@ const PROPERTIES = [
       "lift",
       "swimming pool"
     ],
-    "photos": [],
+    "photos": [Img11, Img43, Img50, Img37],
     "reviews": 202,
     "owner": {
       "name": "Priya Singh",
@@ -4098,7 +4148,7 @@ const PROPERTIES = [
       "power backup",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img34, Img28, Img16, Img46],
     "reviews": 196,
     "owner": {
       "name": "Deepa Nair",
@@ -4163,7 +4213,7 @@ const PROPERTIES = [
       "gym",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img50, Img8, Img29, Img35],
     "reviews": 207,
     "owner": {
       "name": "Vikram Reddy",
@@ -4231,7 +4281,7 @@ const PROPERTIES = [
       "parking",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img35, Img27, Img1, Img31],
     "reviews": 48,
     "owner": {
       "name": "Vikram Reddy",
@@ -4299,7 +4349,7 @@ const PROPERTIES = [
       "parking",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img18, Img28, Img23, Img43],
     "reviews": 210,
     "owner": {
       "name": "Vikram Reddy",
@@ -4363,7 +4413,7 @@ const PROPERTIES = [
       "garden",
       "security"
     ],
-    "photos": [],
+    "photos": [Img19, Img7, Img6, Img29],
     "reviews": 125,
     "owner": {
       "name": "Deepa Nair",
@@ -4431,7 +4481,7 @@ const PROPERTIES = [
       "lift",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img16, Img29, Img20, Img22],
     "reviews": 89,
     "owner": {
       "name": "Dinesh Khanna",
@@ -4498,7 +4548,7 @@ const PROPERTIES = [
       "garden",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img5, Img29, Img1, Img24],
     "reviews": 183,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -4566,7 +4616,7 @@ const PROPERTIES = [
       "swimming pool",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img22, Img19, Img1, Img5],
     "reviews": 170,
     "owner": {
       "name": "Amit Sharma",
@@ -4634,7 +4684,7 @@ const PROPERTIES = [
       "parking",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img30, Img10, Img29, Img22],
     "reviews": 142,
     "owner": {
       "name": "Vikram Reddy",
@@ -4699,7 +4749,7 @@ const PROPERTIES = [
       "lift",
       "parking"
     ],
-    "photos": [],
+    "photos": [Img38, Img17, Img45, Img40],
     "reviews": 51,
     "owner": {
       "name": "Neha Verma",
@@ -4767,7 +4817,7 @@ const PROPERTIES = [
       "gym",
       "swimming pool"
     ],
-    "photos": [],
+    "photos": [Img19, Img30, Img42, Img4],
     "reviews": 215,
     "owner": {
       "name": "Sanjay Mehta",
@@ -4831,7 +4881,7 @@ const PROPERTIES = [
       "swimming pool",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img35, Img23, Img19, Img27],
     "reviews": 35,
     "owner": {
       "name": "Neha Verma",
@@ -4895,7 +4945,7 @@ const PROPERTIES = [
       "security",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img50, Img10, Img28, Img37],
     "reviews": 50,
     "owner": {
       "name": "Vikram Reddy",
@@ -4959,7 +5009,7 @@ const PROPERTIES = [
       "gym",
       "security"
     ],
-    "photos": [],
+    "photos": [Img39, Img19, Img40, Img44],
     "reviews": 52,
     "owner": {
       "name": "Sanjay Mehta",
@@ -5025,7 +5075,7 @@ const PROPERTIES = [
       "clubhouse",
       "garden"
     ],
-    "photos": [],
+    "photos": [Img39, Img30, Img3, Img27],
     "reviews": 197,
     "owner": {
       "name": "Deepa Nair",
@@ -5091,7 +5141,7 @@ const PROPERTIES = [
       "lift",
       "wifi"
     ],
-    "photos": [],
+    "photos": [Img11, Img12, Img23, Img44],
     "reviews": 96,
     "owner": {
       "name": "Ritu Sharma",
@@ -5156,7 +5206,7 @@ const PROPERTIES = [
       "play area",
       "security"
     ],
-    "photos": [],
+    "photos": [Img1, Img49, Img39, Img15],
     "reviews": 51,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -5222,7 +5272,7 @@ const PROPERTIES = [
       "power backup",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img16, Img27, Img40, Img17],
     "reviews": 209,
     "owner": {
       "name": "Rajesh Patel",
@@ -5287,7 +5337,7 @@ const PROPERTIES = [
       "garden",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img18, Img44, Img29, Img10],
     "reviews": 219,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -5355,7 +5405,7 @@ const PROPERTIES = [
       "lift",
       "garden"
     ],
-    "photos": [],
+    "photos": [Img3, Img34, Img19, Img45],
     "reviews": 135,
     "owner": {
       "name": "Rajesh Patel",
@@ -5421,7 +5471,7 @@ const PROPERTIES = [
       "parking",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img33, Img14, Img22, Img10],
     "reviews": 68,
     "owner": {
       "name": "Kavita Joshi",
@@ -5488,7 +5538,7 @@ const PROPERTIES = [
       "swimming pool",
       "parking"
     ],
-    "photos": [],
+    "photos": [Img37, Img10, Img29, Img35],
     "reviews": 214,
     "owner": {
       "name": "Priya Singh",
@@ -5555,7 +5605,7 @@ const PROPERTIES = [
       "wifi",
       "parking"
     ],
-    "photos": [],
+    "photos": [Img47, Img20, Img5, Img22],
     "reviews": 198,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -5620,7 +5670,7 @@ const PROPERTIES = [
       "security",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img8, Img15, Img22, Img50],
     "reviews": 164,
     "owner": {
       "name": "Priya Singh",
@@ -5687,7 +5737,7 @@ const PROPERTIES = [
       "garden",
       "security"
     ],
-    "photos": [],
+    "photos": [Img39, Img41, Img2, Img43],
     "reviews": 146,
     "owner": {
       "name": "Rajesh Patel",
@@ -5754,7 +5804,7 @@ const PROPERTIES = [
       "parking",
       "security"
     ],
-    "photos": [],
+    "photos": [Img16, Img13, Img49, Img40],
     "reviews": 100,
     "owner": {
       "name": "Amit Sharma",
@@ -5819,7 +5869,7 @@ const PROPERTIES = [
       "clubhouse",
       "parking"
     ],
-    "photos": [],
+    "photos": [Img45, Img22, Img2, Img24],
     "reviews": 129,
     "owner": {
       "name": "Rajesh Patel",
@@ -5886,7 +5936,7 @@ const PROPERTIES = [
       "swimming pool",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img39, Img25, Img4, Img34],
     "reviews": 211,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -5953,7 +6003,7 @@ const PROPERTIES = [
       "clubhouse",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img24, Img37, Img28, Img3],
     "reviews": 217,
     "owner": {
       "name": "Vikram Reddy",
@@ -6017,7 +6067,7 @@ const PROPERTIES = [
       "lift",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img43, Img31, Img47, Img36],
     "reviews": 166,
     "owner": {
       "name": "Deepa Nair",
@@ -6085,7 +6135,7 @@ const PROPERTIES = [
       "play area",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img14, Img23, Img40, Img38],
     "reviews": 185,
     "owner": {
       "name": "Vikram Reddy",
@@ -6150,7 +6200,7 @@ const PROPERTIES = [
       "clubhouse",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img1, Img15, Img32, Img14],
     "reviews": 185,
     "owner": {
       "name": "Dinesh Khanna",
@@ -6217,7 +6267,7 @@ const PROPERTIES = [
       "swimming pool",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img10, Img22, Img21, Img18],
     "reviews": 111,
     "owner": {
       "name": "Manish Gupta",
@@ -6284,7 +6334,7 @@ const PROPERTIES = [
       "power backup",
       "swimming pool"
     ],
-    "photos": [],
+    "photos": [Img4, Img27, Img30, Img1],
     "reviews": 125,
     "owner": {
       "name": "Sanjay Mehta",
@@ -6350,7 +6400,7 @@ const PROPERTIES = [
       "play area",
       "garden"
     ],
-    "photos": [],
+    "photos": [Img45, Img14, Img25, Img4],
     "reviews": 214,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -6418,7 +6468,7 @@ const PROPERTIES = [
       "gym",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img44, Img1, Img5, Img21],
     "reviews": 159,
     "owner": {
       "name": "Ritu Sharma",
@@ -6483,7 +6533,7 @@ const PROPERTIES = [
       "parking",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img42, Img17, Img25, Img43],
     "reviews": 26,
     "owner": {
       "name": "Kavita Joshi",
@@ -6549,7 +6599,7 @@ const PROPERTIES = [
       "lift",
       "parking"
     ],
-    "photos": [],
+    "photos": [Img31, Img16, Img30, Img35],
     "reviews": 82,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -6617,7 +6667,7 @@ const PROPERTIES = [
       "garden",
       "swimming pool"
     ],
-    "photos": [],
+    "photos": [Img42, Img6, Img21, Img41],
     "reviews": 176,
     "owner": {
       "name": "Amit Sharma",
@@ -6684,7 +6734,7 @@ const PROPERTIES = [
       "gym",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img48, Img32, Img41, Img21],
     "reviews": 30,
     "owner": {
       "name": "Deepa Nair",
@@ -6752,7 +6802,7 @@ const PROPERTIES = [
       "clubhouse",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img47, Img12, Img8, Img48],
     "reviews": 155,
     "owner": {
       "name": "Rajesh Patel",
@@ -6816,7 +6866,7 @@ const PROPERTIES = [
       "swimming pool",
       "garden"
     ],
-    "photos": [],
+    "photos": [Img23, Img48, Img40, Img19],
     "reviews": 52,
     "owner": {
       "name": "Kavita Joshi",
@@ -6883,7 +6933,7 @@ const PROPERTIES = [
       "wifi",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img11, Img8, Img41, Img20],
     "reviews": 67,
     "owner": {
       "name": "Ritu Sharma",
@@ -6950,7 +7000,7 @@ const PROPERTIES = [
       "power backup",
       "security"
     ],
-    "photos": [],
+    "photos": [Img30, Img48, Img31, Img33],
     "reviews": 198,
     "owner": {
       "name": "Kavita Joshi",
@@ -7016,7 +7066,7 @@ const PROPERTIES = [
       "lift",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img4, Img9, Img24, Img23],
     "reviews": 83,
     "owner": {
       "name": "Ritu Sharma",
@@ -7084,7 +7134,7 @@ const PROPERTIES = [
       "power backup",
       "security"
     ],
-    "photos": [],
+    "photos": [Img12, Img33, Img16, Img13],
     "reviews": 47,
     "owner": {
       "name": "Ritu Sharma",
@@ -7150,7 +7200,7 @@ const PROPERTIES = [
       "parking",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img25, Img10, Img23, Img15],
     "reviews": 163,
     "owner": {
       "name": "Dinesh Khanna",
@@ -7214,7 +7264,7 @@ const PROPERTIES = [
       "play area",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img13, Img36, Img6, Img30],
     "reviews": 161,
     "owner": {
       "name": "Deepa Nair",
@@ -7278,7 +7328,7 @@ const PROPERTIES = [
       "clubhouse",
       "security"
     ],
-    "photos": [],
+    "photos": [Img43, Img17, Img15, Img16],
     "reviews": 170,
     "owner": {
       "name": "Rajesh Patel",
@@ -7342,7 +7392,7 @@ const PROPERTIES = [
       "security",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img10, Img31, Img34, Img11],
     "reviews": 64,
     "owner": {
       "name": "Kavita Joshi",
@@ -7410,7 +7460,7 @@ const PROPERTIES = [
       "clubhouse",
       "garden"
     ],
-    "photos": [],
+    "photos": [Img32, Img2, Img43, Img14],
     "reviews": 129,
     "owner": {
       "name": "Kavita Joshi",
@@ -7476,7 +7526,7 @@ const PROPERTIES = [
       "gym",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img33, Img44, Img46, Img47],
     "reviews": 88,
     "owner": {
       "name": "Neha Verma",
@@ -7542,7 +7592,7 @@ const PROPERTIES = [
       "power backup",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img41, Img15, Img33, Img36],
     "reviews": 86,
     "owner": {
       "name": "Vikram Reddy",
@@ -7609,7 +7659,7 @@ const PROPERTIES = [
       "security",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img46, Img5, Img19, Img4],
     "reviews": 201,
     "owner": {
       "name": "Neha Verma",
@@ -7673,7 +7723,7 @@ const PROPERTIES = [
       "lift",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img15, Img46, Img45, Img40],
     "reviews": 186,
     "owner": {
       "name": "Vikram Reddy",
@@ -7738,7 +7788,7 @@ const PROPERTIES = [
       "play area",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img29, Img24, Img38, Img21],
     "reviews": 34,
     "owner": {
       "name": "Deepa Nair",
@@ -7803,7 +7853,7 @@ const PROPERTIES = [
       "power backup",
       "security"
     ],
-    "photos": [],
+    "photos": [Img49, Img4, Img12, Img39],
     "reviews": 86,
     "owner": {
       "name": "Rajesh Patel",
@@ -7871,7 +7921,7 @@ const PROPERTIES = [
       "garden",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img27, Img29, Img25, Img9],
     "reviews": 96,
     "owner": {
       "name": "Neha Verma",
@@ -7937,7 +7987,7 @@ const PROPERTIES = [
       "parking",
       "garden"
     ],
-    "photos": [],
+    "photos": [Img43, Img39, Img2, Img13],
     "reviews": 143,
     "owner": {
       "name": "Deepa Nair",
@@ -8001,7 +8051,7 @@ const PROPERTIES = [
       "garden",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img11, Img6, Img20, Img50],
     "reviews": 96,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -8066,7 +8116,7 @@ const PROPERTIES = [
       "lift",
       "security"
     ],
-    "photos": [],
+    "photos": [Img20, Img22, Img38, Img21],
     "reviews": 140,
     "owner": {
       "name": "Neha Verma",
@@ -8131,7 +8181,7 @@ const PROPERTIES = [
       "security",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img5, Img2, Img14, Img19],
     "reviews": 107,
     "owner": {
       "name": "Sanjay Mehta",
@@ -8195,7 +8245,7 @@ const PROPERTIES = [
       "wifi",
       "security"
     ],
-    "photos": [],
+    "photos": [Img28, Img29, Img30, Img36],
     "reviews": 156,
     "owner": {
       "name": "Ritu Sharma",
@@ -8261,7 +8311,7 @@ const PROPERTIES = [
       "lift",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img13, Img44, Img2, Img18],
     "reviews": 35,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -8325,7 +8375,7 @@ const PROPERTIES = [
       "wifi",
       "security"
     ],
-    "photos": [],
+    "photos": [Img37, Img45, Img30, Img6],
     "reviews": 17,
     "owner": {
       "name": "Deepa Nair",
@@ -8389,7 +8439,7 @@ const PROPERTIES = [
       "wifi",
       "swimming pool"
     ],
-    "photos": [],
+    "photos": [Img35, Img13, Img42, Img30],
     "reviews": 116,
     "owner": {
       "name": "Priya Singh",
@@ -8456,7 +8506,7 @@ const PROPERTIES = [
       "play area",
       "security"
     ],
-    "photos": [],
+    "photos": [Img2, Img4, Img22, Img45],
     "reviews": 112,
     "owner": {
       "name": "Priya Singh",
@@ -8524,7 +8574,7 @@ const PROPERTIES = [
       "lift",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img19, Img20, Img18, Img1],
     "reviews": 60,
     "owner": {
       "name": "Sanjay Mehta",
@@ -8588,7 +8638,7 @@ const PROPERTIES = [
       "clubhouse",
       "swimming pool"
     ],
-    "photos": [],
+    "photos": [Img12, Img18, Img32, Img7],
     "reviews": 24,
     "owner": {
       "name": "Sanjay Mehta",
@@ -8653,7 +8703,7 @@ const PROPERTIES = [
       "garden",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img23, Img45, Img27, Img48],
     "reviews": 165,
     "owner": {
       "name": "Manish Gupta",
@@ -8719,7 +8769,7 @@ const PROPERTIES = [
       "parking",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img43, Img10, Img39, Img27],
     "reviews": 24,
     "owner": {
       "name": "Deepa Nair",
@@ -8786,7 +8836,7 @@ const PROPERTIES = [
       "lift",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img32, Img13, Img18, Img23],
     "reviews": 130,
     "owner": {
       "name": "Neha Verma",
@@ -8852,7 +8902,7 @@ const PROPERTIES = [
       "lift",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img2, Img14, Img33, Img34],
     "reviews": 60,
     "owner": {
       "name": "Vikram Reddy",
@@ -8920,7 +8970,7 @@ const PROPERTIES = [
       "parking",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img46, Img21, Img35, Img42],
     "reviews": 201,
     "owner": {
       "name": "Amit Sharma",
@@ -8986,7 +9036,7 @@ const PROPERTIES = [
       "security",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img46, Img40, Img4, Img45],
     "reviews": 104,
     "owner": {
       "name": "Deepa Nair",
@@ -9052,7 +9102,7 @@ const PROPERTIES = [
       "gym",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img42, Img43, Img21, Img27],
     "reviews": 161,
     "owner": {
       "name": "Rajesh Patel",
@@ -9117,7 +9167,7 @@ const PROPERTIES = [
       "wifi",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img41, Img31, Img16, Img32],
     "reviews": 197,
     "owner": {
       "name": "Neha Verma",
@@ -9185,7 +9235,7 @@ const PROPERTIES = [
       "clubhouse",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img45, Img19, Img25, Img10],
     "reviews": 117,
     "owner": {
       "name": "Deepa Nair",
@@ -9249,7 +9299,7 @@ const PROPERTIES = [
       "clubhouse",
       "security"
     ],
-    "photos": [],
+    "photos": [Img10, Img8, Img43, Img19],
     "reviews": 148,
     "owner": {
       "name": "Deepa Nair",
@@ -9313,7 +9363,7 @@ const PROPERTIES = [
       "wifi",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img4, Img18, Img24, Img8],
     "reviews": 146,
     "owner": {
       "name": "Rajesh Patel",
@@ -9377,7 +9427,7 @@ const PROPERTIES = [
       "play area",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img2, Img43, Img50, Img6],
     "reviews": 190,
     "owner": {
       "name": "Sanjay Mehta",
@@ -9444,7 +9494,7 @@ const PROPERTIES = [
       "swimming pool",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img40, Img39, Img24, Img11],
     "reviews": 139,
     "owner": {
       "name": "Amit Sharma",
@@ -9512,7 +9562,7 @@ const PROPERTIES = [
       "play area",
       "parking"
     ],
-    "photos": [],
+    "photos": [Img7, Img34, Img18, Img44],
     "reviews": 57,
     "owner": {
       "name": "Ritu Sharma",
@@ -9577,7 +9627,7 @@ const PROPERTIES = [
       "gym",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img37, Img14, Img5, Img3],
     "reviews": 205,
     "owner": {
       "name": "Deepa Nair",
@@ -9644,7 +9694,7 @@ const PROPERTIES = [
       "garden",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img42, Img32, Img8, Img13],
     "reviews": 95,
     "owner": {
       "name": "Dinesh Khanna",
@@ -9709,7 +9759,7 @@ const PROPERTIES = [
       "power backup",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img29, Img28, Img8, Img35],
     "reviews": 194,
     "owner": {
       "name": "Dinesh Khanna",
@@ -9776,7 +9826,7 @@ const PROPERTIES = [
       "swimming pool",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img12, Img38, Img19, Img24],
     "reviews": 81,
     "owner": {
       "name": "Neha Verma",
@@ -9843,7 +9893,7 @@ const PROPERTIES = [
       "parking",
       "garden"
     ],
-    "photos": [],
+    "photos": [Img7, Img37, Img24, Img8],
     "reviews": 95,
     "owner": {
       "name": "Priya Singh",
@@ -9911,7 +9961,7 @@ const PROPERTIES = [
       "security",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img19, Img31, Img2, Img25],
     "reviews": 28,
     "owner": {
       "name": "Neha Verma",
@@ -9976,7 +10026,7 @@ const PROPERTIES = [
       "gym",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img28, Img15, Img13, Img49],
     "reviews": 113,
     "owner": {
       "name": "Priya Singh",
@@ -10044,7 +10094,7 @@ const PROPERTIES = [
       "security",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img38, Img43, Img42, Img21],
     "reviews": 113,
     "owner": {
       "name": "Sanjay Mehta",
@@ -10111,7 +10161,7 @@ const PROPERTIES = [
       "garden",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img34, Img15, Img45, Img13],
     "reviews": 18,
     "owner": {
       "name": "Rajesh Patel",
@@ -10178,7 +10228,7 @@ const PROPERTIES = [
       "clubhouse",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img39, Img6, Img2, Img3],
     "reviews": 108,
     "owner": {
       "name": "Rajesh Patel",
@@ -10245,7 +10295,7 @@ const PROPERTIES = [
       "security",
       "garden"
     ],
-    "photos": [],
+    "photos": [Img25, Img47, Img13, Img35],
     "reviews": 39,
     "owner": {
       "name": "Dinesh Khanna",
@@ -10312,7 +10362,7 @@ const PROPERTIES = [
       "swimming pool",
       "wifi"
     ],
-    "photos": [],
+    "photos": [Img42, Img41, Img27, Img21],
     "reviews": 144,
     "owner": {
       "name": "Neha Verma",
@@ -10380,7 +10430,7 @@ const PROPERTIES = [
       "gym",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img13, Img39, Img2, Img42],
     "reviews": 33,
     "owner": {
       "name": "Neha Verma",
@@ -10446,7 +10496,7 @@ const PROPERTIES = [
       "clubhouse",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img24, Img36, Img45, Img40],
     "reviews": 88,
     "owner": {
       "name": "Manish Gupta",
@@ -10511,7 +10561,7 @@ const PROPERTIES = [
       "parking",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img39, Img6, Img40, Img41],
     "reviews": 130,
     "owner": {
       "name": "Vikram Reddy",
@@ -10575,7 +10625,7 @@ const PROPERTIES = [
       "clubhouse",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img14, Img28, Img34, Img22],
     "reviews": 13,
     "owner": {
       "name": "Sanjay Mehta",
@@ -10640,7 +10690,7 @@ const PROPERTIES = [
       "clubhouse",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img16, Img2, Img15, Img35],
     "reviews": 137,
     "owner": {
       "name": "Sanjay Mehta",
@@ -10706,7 +10756,7 @@ const PROPERTIES = [
       "garden",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img41, Img22, Img20, Img42],
     "reviews": 92,
     "owner": {
       "name": "Dinesh Khanna",
@@ -10773,7 +10823,7 @@ const PROPERTIES = [
       "gym",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img16, Img36, Img19, Img48],
     "reviews": 177,
     "owner": {
       "name": "Sanjay Mehta",
@@ -10841,7 +10891,7 @@ const PROPERTIES = [
       "lift",
       "wifi"
     ],
-    "photos": [],
+    "photos": [Img36, Img8, Img41, Img18],
     "reviews": 138,
     "owner": {
       "name": "Kavita Joshi",
@@ -10906,7 +10956,7 @@ const PROPERTIES = [
       "swimming pool",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img41, Img27, Img7, Img21],
     "reviews": 211,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -10972,7 +11022,7 @@ const PROPERTIES = [
       "swimming pool",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img5, Img4, Img19, Img50],
     "reviews": 120,
     "owner": {
       "name": "Manish Gupta",
@@ -11039,7 +11089,7 @@ const PROPERTIES = [
       "power backup",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img19, Img37, Img30, Img24],
     "reviews": 193,
     "owner": {
       "name": "Dinesh Khanna",
@@ -11107,7 +11157,7 @@ const PROPERTIES = [
       "power backup",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img6, Img18, Img13, Img22],
     "reviews": 158,
     "owner": {
       "name": "Vikram Reddy",
@@ -11172,7 +11222,7 @@ const PROPERTIES = [
       "gym",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img5, Img48, Img43, Img7],
     "reviews": 206,
     "owner": {
       "name": "Manish Gupta",
@@ -11239,7 +11289,7 @@ const PROPERTIES = [
       "gym",
       "garden"
     ],
-    "photos": [],
+    "photos": [Img2, Img32, Img38, Img8],
     "reviews": 106,
     "owner": {
       "name": "Manish Gupta",
@@ -11305,7 +11355,7 @@ const PROPERTIES = [
       "power backup",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img11, Img10, Img33, Img6],
     "reviews": 80,
     "owner": {
       "name": "Kavita Joshi",
@@ -11371,7 +11421,7 @@ const PROPERTIES = [
       "lift",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img21, Img43, Img50, Img40],
     "reviews": 52,
     "owner": {
       "name": "Sanjay Mehta",
@@ -11436,7 +11486,7 @@ const PROPERTIES = [
       "lift",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img48, Img41, Img49, Img15],
     "reviews": 178,
     "owner": {
       "name": "Neha Verma",
@@ -11500,7 +11550,7 @@ const PROPERTIES = [
       "lift",
       "swimming pool"
     ],
-    "photos": [],
+    "photos": [Img10, Img4, Img38, Img47],
     "reviews": 163,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -11567,7 +11617,7 @@ const PROPERTIES = [
       "wifi",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img17, Img5, Img10, Img34],
     "reviews": 38,
     "owner": {
       "name": "Priya Singh",
@@ -11631,7 +11681,7 @@ const PROPERTIES = [
       "wifi",
       "swimming pool"
     ],
-    "photos": [],
+    "photos": [Img31, Img24, Img48, Img3],
     "reviews": 101,
     "owner": {
       "name": "Dinesh Khanna",
@@ -11695,7 +11745,7 @@ const PROPERTIES = [
       "lift",
       "parking"
     ],
-    "photos": [],
+    "photos": [Img37, Img5, Img7, Img38],
     "reviews": 101,
     "owner": {
       "name": "Priya Singh",
@@ -11763,7 +11813,7 @@ const PROPERTIES = [
       "play area",
       "parking"
     ],
-    "photos": [],
+    "photos": [Img21, Img37, Img14, Img49],
     "reviews": 60,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -11830,7 +11880,7 @@ const PROPERTIES = [
       "parking",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img29, Img7, Img3, Img8],
     "reviews": 157,
     "owner": {
       "name": "Rajesh Patel",
@@ -11894,7 +11944,7 @@ const PROPERTIES = [
       "garden",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img29, Img27, Img28, Img37],
     "reviews": 113,
     "owner": {
       "name": "Amit Sharma",
@@ -11962,7 +12012,7 @@ const PROPERTIES = [
       "clubhouse",
       "power backup"
     ],
-    "photos": [],
+    "photos": [Img37, Img29, Img7, Img21],
     "reviews": 51,
     "owner": {
       "name": "Ritu Sharma",
@@ -12028,7 +12078,7 @@ const PROPERTIES = [
       "swimming pool",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img35, Img27, Img25, Img16],
     "reviews": 168,
     "owner": {
       "name": "Priya Singh",
@@ -12092,7 +12142,7 @@ const PROPERTIES = [
       "parking",
       "security"
     ],
-    "photos": [],
+    "photos": [Img42, Img12, Img48, Img8],
     "reviews": 196,
     "owner": {
       "name": "Vikram Reddy",
@@ -12158,7 +12208,7 @@ const PROPERTIES = [
       "lift",
       "parking"
     ],
-    "photos": [],
+    "photos": [Img43, Img31, Img38, Img35],
     "reviews": 139,
     "owner": {
       "name": "Manish Gupta",
@@ -12224,7 +12274,7 @@ const PROPERTIES = [
       "gym",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img30, Img13, Img7, Img16],
     "reviews": 15,
     "owner": {
       "name": "Ritu Sharma",
@@ -12292,7 +12342,7 @@ const PROPERTIES = [
       "wifi",
       "parking"
     ],
-    "photos": [],
+    "photos": [Img41, Img37, Img31, Img11],
     "reviews": 107,
     "owner": {
       "name": "Neha Verma",
@@ -12356,7 +12406,7 @@ const PROPERTIES = [
       "security",
       "garden"
     ],
-    "photos": [],
+    "photos": [Img37, Img39, Img16, Img35],
     "reviews": 128,
     "owner": {
       "name": "Neha Verma",
@@ -12423,7 +12473,7 @@ const PROPERTIES = [
       "clubhouse",
       "garden"
     ],
-    "photos": [],
+    "photos": [Img17, Img33, Img16, Img44],
     "reviews": 116,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -12490,7 +12540,7 @@ const PROPERTIES = [
       "clubhouse",
       "wifi"
     ],
-    "photos": [],
+    "photos": [Img15, Img8, Img6, Img50],
     "reviews": 48,
     "owner": {
       "name": "Kavita Joshi",
@@ -12557,7 +12607,7 @@ const PROPERTIES = [
       "play area",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img36, Img46, Img33, Img42],
     "reviews": 123,
     "owner": {
       "name": "Priya Singh",
@@ -12623,7 +12673,7 @@ const PROPERTIES = [
       "garden",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img25, Img24, Img9, Img29],
     "reviews": 209,
     "owner": {
       "name": "Priya Singh",
@@ -12687,7 +12737,7 @@ const PROPERTIES = [
       "wifi",
       "play area"
     ],
-    "photos": [],
+    "photos": [Img38, Img48, Img28, Img46],
     "reviews": 79,
     "owner": {
       "name": "Sneha Kulkarni",
@@ -12753,7 +12803,7 @@ const PROPERTIES = [
       "gym",
       "clubhouse"
     ],
-    "photos": [],
+    "photos": [Img24, Img35, Img30, Img34],
     "reviews": 88,
     "owner": {
       "name": "Kavita Joshi",
@@ -12817,7 +12867,7 @@ const PROPERTIES = [
       "security",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img17, Img25, Img37, Img36],
     "reviews": 211,
     "owner": {
       "name": "Rajesh Patel",
@@ -12885,7 +12935,7 @@ const PROPERTIES = [
       "power backup",
       "security"
     ],
-    "photos": [],
+    "photos": [Img39, Img7, Img33, Img5],
     "reviews": 35,
     "owner": {
       "name": "Deepa Nair",
@@ -12952,7 +13002,7 @@ const PROPERTIES = [
       "play area",
       "gym"
     ],
-    "photos": [],
+    "photos": [Img17, Img38, Img7, Img36],
     "reviews": 59,
     "owner": {
       "name": "Rajesh Patel",
@@ -13018,7 +13068,7 @@ const PROPERTIES = [
       "clubhouse",
       "swimming pool"
     ],
-    "photos": [],
+    "photos": [Img25, Img5, Img49, Img29],
     "reviews": 119,
     "owner": {
       "name": "Priya Singh",
@@ -13086,7 +13136,7 @@ const PROPERTIES = [
       "parking",
       "lift"
     ],
-    "photos": [],
+    "photos": [Img22, Img11, Img35, Img21],
     "reviews": 19,
     "owner": {
       "name": "Amit Sharma",
@@ -13151,7 +13201,7 @@ const PROPERTIES = [
       "garden",
       "swimming pool"
     ],
-    "photos": [],
+    "photos": [Img23, Img33, Img2, Img20],
     "reviews": 216,
     "owner": {
       "name": "Sneha Kulkarni",

@@ -1,8 +1,26 @@
 .property-image {
-    height: 200px;
-            
+    width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 15px;
+  cursor: pointer;
 }
-
+.property-photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+  margin: 18px 0;
+}
+.property-photo-gallery img {
+  width: 100%;
+  height: 200px;
+    object-fit: cover;
+    border-radius: 10px;  }  
+.property-image:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+  
 .property-info {
   background: linear-gradient(135deg, #ffffff, #f0f7ff);
   padding: 10px;
