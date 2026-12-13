@@ -4,7 +4,26 @@ import { useParams } from 'react-router';
 import DummyImg from "./house.png";
 import PROPERTIES from "./../../data";
 import RatingView from '../../components/RatingView/RatingView';
-import { Hospital, University, Plane, ShoppingBag, TramFront,TrainFront  } from 'lucide-react';
+import {
+  Hospital,
+  University,
+  Plane,
+  ShoppingBag,
+  TramFront,
+  TrainFront,
+  Wifi,
+  ShieldCheck,
+  CarFront,
+  Building2,
+  Flower2,
+  BatteryCharging,
+  Trees,
+  Flame,
+  Dumbbell,
+  ArrowUpDown,
+  Waves,
+} from 'lucide-react';
+import SubHeading from '../../components/SubHeading/SubHeading';
 function PropertyDetails() {
 
   const { id } = useParams();
@@ -19,14 +38,17 @@ function PropertyDetails() {
     METRO_STATION:<TrainFront />, 
   };
   const AMINITY_ICON_MAP = {
-    wifi: "",
-    security: "",
-    parking: "",
-    clubhouse: "",
-    garden: "",
-    "power backup": "",
-    "play area": "",
-    "Fire safety": "",
+    wifi: <Wifi />,
+    security: <ShieldCheck />,
+    parking: <CarFront />,
+    clubhouse: <Building2 />,
+    garden: <Flower2 />,
+    "power backup": <BatteryCharging />,
+    "play area": <Trees />,
+    "fire safety": <Flame />,
+    gym: <Dumbbell />,
+    lift: <ArrowUpDown />,
+    "swimming pool": <Waves />,
   };
 
   if (!propertyDetails) {
@@ -39,28 +61,27 @@ function PropertyDetails() {
     <div>
       <img src={DummyImg} alt="Property" className="property-image" />
       <h1>{propertyDetails.title}</h1>
+            <div className="property-info">
       <p>Type: {propertyDetails.propertyType}</p>
       <p>Size: {propertyDetails.size}</p>
       <p>Rent: ₹{propertyDetails.rent} / month</p>
       <p>Description: {propertyDetails.description}</p>
       <p>Location: {propertyDetails.area}, {propertyDetails.city}</p>
-      <p>Owner: {owner.name}</p>
-      <p>Phone: {owner.phone}</p>
-      <p>Email: {owner.email}</p>
+      </div>
       <div>
-        <h2>Aminities</h2>
+        <SubHeading subheading="Amenities:" />
         <div className="amenities-container">
         {propertyDetails?.amenities?.map((amenity, index) => {
           return (
             <div key={index} className="amenity-card">
-            {AMINITY_ICON_MAP[amenity]} {amenity}
+            {AMINITY_ICON_MAP[amenity.toLowerCase()]} {amenity}
             </div>
           );
         })}
         </div>
       </div>
       <div className="nearby-places">
-        <h2>Nearby Places:</h2>
+        <SubHeading subheading="Nearby Places:" />
         <div className="nearby-places-grid">
           <p className="nearby-place">{NEARBY_PLACES_ICON_MAP.Hospital}Hospitals: {nearby.hospitals.join(', ')}</p>
           <p className="nearby-place">{NEARBY_PLACES_ICON_MAP.SCHOOLS}Schools: {nearby.schools.join(', ')}</p>
@@ -72,7 +93,7 @@ function PropertyDetails() {
       </div>
 
       <div>
-        <h2>What tenants say about this property (Rating:4.4)</h2>
+        <SubHeading subheading="What tenants say about this property (Rating:4.4):" />
         {propertyDetails.reviewDetails?.map((review, index) =>{
         return <div key={index} className="review-card">
           <div className="review-card-avatar">
@@ -85,6 +106,19 @@ function PropertyDetails() {
         </div>
     })
   }</div>
+  <div>
+    <SubHeading subheading="Contact Owner:" />
+    <p className="owner-info-text">Owner: <b> {owner.name}</b></p>
+      <p className="owner-info-text">Phone: <a href={`tel:${owner.phone}`}>
+        {propertyDetails.owner?.phone}</a></p>
+      <p className="owner-info-text">Email:
+        <a href={`mailto:${owner.email}`}>
+        {propertyDetails.owner?.email}</a>
+        </p>
+
+  </div>
+  <hr />
+  <hr/>
   <p>Available: {propertyDetails.available?"Yes":"No"}</p>
   <p> Last updated: {propertyDetails.postedDate}</p>
   
