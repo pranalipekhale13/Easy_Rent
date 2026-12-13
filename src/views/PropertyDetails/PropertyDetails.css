@@ -48,3 +48,17 @@
     color: white;
 
 }
+.amenities-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.amenity-card {
+    border: 1px solid black;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 50px;
+    background-color: #f9f9f9;
+    width: fit-content;
+
+}

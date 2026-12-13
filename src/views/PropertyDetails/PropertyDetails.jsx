@@ -18,11 +18,22 @@ function PropertyDetails() {
     RAILWAY_STATION:<TramFront />,
     METRO_STATION:<TrainFront />, 
   };
+  const AMINITY_ICON_MAP = {
+    wifi: "",
+    security: "",
+    parking: "",
+    clubhouse: "",
+    garden: "",
+    "power backup": "",
+    "play area": "",
+    "Fire safety": "",
+  };
+
   if (!propertyDetails) {
     return <h1>Property not found</h1>;
   }
 
-  const { owner, nearby, amenities } = propertyDetails;
+  const { owner, nearby } = propertyDetails;
 
   return (
     <div>
@@ -33,14 +44,25 @@ function PropertyDetails() {
       <p>Rent: ₹{propertyDetails.rent} / month</p>
       <p>Description: {propertyDetails.description}</p>
       <p>Location: {propertyDetails.area}, {propertyDetails.city}</p>
-      <p>Amenities: {amenities.join(', ')}</p>
       <p>Owner: {owner.name}</p>
       <p>Phone: {owner.phone}</p>
       <p>Email: {owner.email}</p>
+      <div>
+        <h2>Aminities</h2>
+        <div className="amenities-container">
+        {propertyDetails?.amenities?.map((amenity, index) => {
+          return (
+            <div key={index} className="amenity-card">
+            {AMINITY_ICON_MAP[amenity]} {amenity}
+            </div>
+          );
+        })}
+        </div>
+      </div>
       <div className="nearby-places">
         <h2>Nearby Places:</h2>
         <div className="nearby-places-grid">
-          <p className="nearby-place">{NEARBY_PLACES_ICON_MAP .Hospital}Hospitals: {nearby.hospitals.join(', ')}</p>
+          <p className="nearby-place">{NEARBY_PLACES_ICON_MAP.Hospital}Hospitals: {nearby.hospitals.join(', ')}</p>
           <p className="nearby-place">{NEARBY_PLACES_ICON_MAP.SCHOOLS}Schools: {nearby.schools.join(', ')}</p>
           <p className="nearby-place">{NEARBY_PLACES_ICON_MAP.AIRPORT}Airport: {nearby.airport}</p>
           <p className="nearby-place">{NEARBY_PLACES_ICON_MAP.MALLS}Malls: {nearby.malls.join(', ')}</p>
@@ -63,6 +85,9 @@ function PropertyDetails() {
         </div>
     })
   }</div>
+  <p>Available: {propertyDetails.available?"Yes":"No"}</p>
+  <p> Last updated: {propertyDetails.postedDate}</p>
+  
   </div>
  ) };
 
