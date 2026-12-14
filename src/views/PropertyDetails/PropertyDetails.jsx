@@ -1,7 +1,6 @@
 import React, { useEffect } from 'react';
 import './PropertyDetails.css'
 import { useParams } from 'react-router';
-import DummyImg from "./house.png";
 import PROPERTIES from "./../../data";
 import RatingView from '../../components/RatingView/RatingView';
 import {
