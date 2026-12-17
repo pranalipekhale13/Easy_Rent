@@ -3,6 +3,8 @@ import PROPERTIES from '../../data'
 import PropertyCard from '../../components/PropertyCard/PropertyCard';
 import { useEffect, useState } from 'react';
 import Input from '../../components/Input/Input';
+import ImgHouse from '../Properties/House_searching.png'
+
 function Properties() {
   const [properties, setProperties] = useState(PROPERTIES);
   const [searchTerm, setSearchTerm] = useState('');
@@ -14,6 +16,7 @@ function Properties() {
     size: '',
 
   });
+
   const usedOptionValues = []
 
   useEffect(() => {
@@ -29,6 +32,15 @@ function Properties() {
       setProperties(filteredProperties);
     }
   }, [searchTerm]);
+
+  const displayedProperties = properties.filter((property) => {
+    const { city, propertyType, size } = filtereValues;
+    if (city && property.city !== city) return false;
+    if (propertyType && property.propertyType !== propertyType) return false;
+    if (size && property.size !== size) return false;
+    return true;
+  });
+
   return (
     <div>
       
@@ -53,18 +65,6 @@ function Properties() {
           })
         }
         </select>
-        <select value={filtereValues.area}
-       onChange={(e) => 
-       setFiltereValues({ ...filtereValues, area: e.target.value })}>
-        <option value="">Select Area</option>
-        {
-          PROPERTIES.map((property) => {
-            if (usedOptionValues.includes(property.area)) return null;
-            usedOptionValues.push(property.area);
-            return <option key={property.id} value={property.area}>{property.area}</option>;
-          })
-        }
-       </select>
         <select value={filtereValues.propertyType}
        onChange={(e) => 
        setFiltereValues({ ...filtereValues, propertyType: e.target.value })}>
@@ -93,7 +93,7 @@ function Properties() {
        
       </div>
       <div className="properties-container">
-      {properties.map((propertyobj) => {
+      {displayedProperties.map((propertyobj) => {
         const { id, title, propertyType, size, rent, reviewDetails, photos } = propertyobj;
 
         
@@ -115,6 +115,17 @@ function Properties() {
       );
     })}
     </div>
+    {displayedProperties.length === 0 ? (
+      <div className="no-result-container">
+      <img src={ImgHouse} alt="No properties found" className="no-result-image" />
+       <h1 className="no-result-title">No properties found</h1>
+      <p className="no-result-message">Don't lose hope! Try adjusting your search criteria to find the perfect property for you.
+      <br/>
+      In {filtereValues.city} there are currently no properties for {""}{filtereValues.propertyType} of size {filtereValues.size}. please try searching in a different city or adjusting the filters to find available properties.
+      </p>
+
+      </div>
+    ) : null}
     </div>
   )
 }
