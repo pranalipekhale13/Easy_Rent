@@ -3,6 +3,7 @@ import PROPERTIES from '../../data'
 import PropertyCard from '../../components/PropertyCard/PropertyCard';
 import { useEffect, useState } from 'react';
 import Input from '../../components/Input/Input';
+import Select from '../../components/Select/Select';
 import ImgHouse from '../Properties/House_searching.png'
 
 function Properties() {
@@ -51,47 +52,32 @@ function Properties() {
         onChange={(e) => setSearchTerm(e.target.value)}
       />
       </div>
+
       <div className="filter-container">
-       <select value={filtereValues.city}
+       <Select
+        value={filtereValues.city}
        onChange={(e) => 
-       setFiltereValues({ ...filtereValues, city: e.target.value })}>
-        <option value="">Select City</option>
-        {
-          PROPERTIES.map((property) => {
-
-            if (usedOptionValues.includes(property.city)) return null;
-            usedOptionValues.push(property.city);
-            return <option key={property.id} value={property.city}>{property.city}</option>;
-          })
-        }
-        </select>
-        <select value={filtereValues.propertyType}
+       setFiltereValues({ ...filtereValues, city: e.target.value })
+      }
+      options={PROPERTIES.map((property) => property.city)}
+      label="city"
+       />
+        <Select value={filtereValues.propertyType}
        onChange={(e) => 
-       setFiltereValues({ ...filtereValues, propertyType: e.target.value })}>
-        <option value="">Select Property Type</option>
-        {
-          PROPERTIES.map((property) => {
-            if (usedOptionValues.includes(property.propertyType)) return null;
-            usedOptionValues.push(property.propertyType);
-            return <option key={property.id} value={property.propertyType}>{property.propertyType}</option>;
-          })
-        }
-       </select>
-        <select value={filtereValues.size}
+       setFiltereValues({ ...filtereValues, propertyType: e.target.value })
+       }
+       label="propertyType"
+       options={PROPERTIES.map((property) => property.propertyType)}
+         />
+        <Select  value={filtereValues.size}
        onChange={(e) => 
-       setFiltereValues({ ...filtereValues, size: e.target.value })}>
-        <option value="">Select Size</option>
-        {
-          PROPERTIES.map((property) => {
-            if (usedOptionValues.includes(property.size)) return null;
-            usedOptionValues.push(property.size);
-            return <option key={property.id} value={property.size}>{property.size}</option>;
-          })
-        }
-
-       </select>
-       
+       setFiltereValues({ ...filtereValues, size: e.target.value })
+       }
+       label="size"
+       options={PROPERTIES.map((property) => property.size)}
+        />
       </div>
+
       <div className="properties-container">
       {displayedProperties.map((propertyobj) => {
         const { id, title, propertyType, size, rent, reviewDetails, photos } = propertyobj;
