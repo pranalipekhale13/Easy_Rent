@@ -1,0 +1,10 @@
+.footer {
+
+  background-color: #ff7045;
+  padding: 10px 20px;
+justify-content: center;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+}

@@ -5,6 +5,8 @@ import { useEffect, useState } from 'react';
 import Input from '../../components/Input/Input';
 import Select from '../../components/Select/Select';
 import ImgHouse from '../Properties/House_searching.png'
+import Navbar from '../../components/Navbar/Navbar';
+import Footer from "../../components/Footer/Footer";
 
 function Properties() {
   const [properties, setProperties] = useState(PROPERTIES);
@@ -44,7 +46,7 @@ function Properties() {
 
   return (
     <div>
-      
+      <Navbar />
       <div className="search-container">
       <Input
         placeholder="Search for properties..."
@@ -112,6 +114,7 @@ function Properties() {
 
       </div>
     ) : null}
+    <Footer />
     </div>
   )
 }

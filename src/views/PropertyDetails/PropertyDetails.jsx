@@ -3,6 +3,8 @@ import './PropertyDetails.css'
 import { useParams } from 'react-router';
 import PROPERTIES from "./../../data";
 import RatingView from '../../components/RatingView/RatingView';
+import Navbar from '../../components/Navbar/Navbar';
+import Footer from "../../components/Footer/Footer";
 import {
   Hospital,
   University,
@@ -23,6 +25,8 @@ import {
   Waves,
 } from 'lucide-react';
 import SubHeading from '../../components/SubHeading/SubHeading';
+
+
 function PropertyDetails() {
 
   const { id } = useParams();
@@ -60,6 +64,7 @@ useEffect(() => {
 
   return (
     <div>
+      <Navbar />
        <div className="property-photo-gallery">
         {propertyDetails.photos.map((photo, index) => (
           <img
@@ -132,7 +137,7 @@ useEffect(() => {
   <hr/>
   <p>Available: {propertyDetails.available?"Yes":"No"}</p>
   <p> Last updated: {propertyDetails.postedDate}</p>
-  
+  <Footer />
   </div>
  ) };
 

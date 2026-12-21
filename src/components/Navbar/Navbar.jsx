@@ -1,11 +1,24 @@
-
+import "./Navbar.css";
+import IMgLogo from "./rent.png";
+import { Link, useNavigate } from "react-router";
 
 function Navbar() {
+  const navigate = useNavigate();
   return (
-    <div>
-      
+    <div className="navbar">
+      <div className="brand-container" onClick={() => navigate("/")}>
+      <img src={IMgLogo} alt="EasyRent Logo" className="Navbar-logo" />
+      <h2>
+        <span className="brand-name-1">Easy</span>
+        <span className="brand-name-2">Rent</span>
+      </h2>
+      </div>
+      <Link to="/" className="nav-link">Home</Link>
+      <Link to="/properties" className="nav-link">Properties</Link>
+       <Link to="/about" className="nav-link">About Us</Link>
+
     </div>
-  )
+  );
 }
 
 export default Navbar
