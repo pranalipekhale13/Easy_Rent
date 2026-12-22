@@ -7,6 +7,7 @@ import Home from './views/Home/Home';
 import About from './views/About/About';
 import Properties from './views/Properties/Properties';
 import PropertyDetails from "./views/PropertyDetails/PropertyDetails";
+import Contact from './views/Contact/Contact';
 
 const root = createRoot(document.getElementById('root'))
 
@@ -19,6 +20,7 @@ root.render(
         <Route path='/about' element={<About />} />
         <Route path='/properties' element={<Properties />} />
         <Route path='/property/:id' element={<PropertyDetails />} />
+        <Route path='/contact' element={<Contact />} />
 
     </Routes>
 
