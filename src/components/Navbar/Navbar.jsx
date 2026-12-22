@@ -9,8 +9,8 @@ function Navbar() {
       <div className="brand-container" onClick={() => navigate("/")}>
       <img src={IMgLogo} alt="EasyRent Logo" className="Navbar-logo" />
       <h2>
-        <span className="brand-name-1">Easy</span>
-        <span className="brand-name-2">Rent</span>
+        <span className="brand-name-1">Ren</span>
+        <span className="brand-name-2">tora</span>
       </h2>
       </div>
       <Link to="/" className="nav-link">Home</Link>

@@ -47,6 +47,19 @@ import Img47 from "./assets/47.jpg"
 import Img48 from "./assets/48.jpg"
 import Img49 from "./assets/49.jpg"
 import Img50 from "./assets/50.jpg"
+import {
+  BadgeCheck,
+  Building2,
+  Calendar,
+  CheckCircle,
+  CircleDollarSign,
+  CirclePercent,
+  CreditCard,
+  Headset,
+  KeyRound,
+  Search,
+  ShieldCheck,
+} from "lucide-react"
 
 const PROPERTIES = [
   {
@@ -13253,6 +13266,59 @@ const PROPERTIES = [
       }
     ]
   }
+];
+
+export const FEATURES = [
+  {
+    title: "Verified Listings",
+    icon: <BadgeCheck className="feature-icon"/>,
+    description: "All listings are verified for authenticity.",
+  },
+  {
+    title: "No Brokerage",
+    icon: <CirclePercent className="feature-icon"/>,
+    description: "Rent directly without paying brokerage fees.",
+  },
+  {
+    title: "24/7 Customer Support",
+    icon: <Headset className="feature-icon" />,
+    description: "Get help with your rental questions at any time.",
+  },
+  {
+    title: "Flexible Lease Terms",
+    icon: <Calendar className="feature-icon"/>,
+    description: "Choose lease terms that work for your needs.",
+  },
+  {
+    title: "Wide Range of Properties",
+    icon: <Building2 className="feature-icon"/>,
+    description: "Explore a variety of properties to find the right fit.",
+  },
+  {
+    title: "Transparent Pricing",
+    icon: <CircleDollarSign className="feature-icon"/>,
+    description: "See clear pricing details before making a decision.",
+  },
+  {
+    title: "Easy Property Search",
+    icon: <Search className="feature-icon"/>,
+    description: "Find properties easily with a straightforward search.",
+  },
+  {
+    title: "Online Rent Payments",
+    icon: <CreditCard className="feature-icon"/>,
+    description: "Pay your rent conveniently online.",
+  },
+  {
+    title: "Secure Booking",
+    icon: <ShieldCheck className="feature-icon"/>,
+    description: "Book your property through a secure process.",
+  },
+  {
+    title: "Move-in Assistance",
+    icon: <KeyRound className="feature-icon"/>,
+    description: "Get support to make your move-in smoother.",
+  },
 ];
 
 export default PROPERTIES;
